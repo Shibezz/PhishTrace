@@ -87,7 +87,7 @@ The bundled Public Suffix List snapshot was converted from the installed JDK 21 
 python -m unittest discover -s tests -v
 ```
 
-The tests use fixtures and mocks for external services. Install the dashboard dependencies to run the Streamlit interaction tests. [HANDOFF.md](HANDOFF.md) records the latest verification.
+The tests use fixtures and mocks for external services. Install the dashboard dependencies to run the Streamlit interaction tests.
 
 ## Evaluation
 
