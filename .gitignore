@@ -1,0 +1,5 @@
+/.deps/
+/.venv/
+/reports/
+__pycache__/
+*.py[cod]

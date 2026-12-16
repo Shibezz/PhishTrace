@@ -1,0 +1,615 @@
+{
+  "schema_version": 2,
+  "mode": "synthetic_demo",
+  "observed_at": "2025-06-20T12:00:00+00:00",
+  "brand": {
+    "given": "example.test",
+    "label": "example",
+    "site_domain": "example.test"
+  },
+  "dns_source": "PhishTrace synthetic DNS fixture",
+  "summary": {
+    "high": 2,
+    "moderate": 0,
+    "low": 2
+  },
+  "findings": [
+    {
+      "domain": {
+        "hostname": "example.test",
+        "site_domain": "example.test",
+        "registration_domain": "example.test",
+        "label": "example"
+      },
+      "similarity": {
+        "distance": 0,
+        "similarity": 1.0,
+        "typo": null,
+        "is_idn": false,
+        "lookalike": null,
+        "brand_in_label": true,
+        "keywords": [],
+        "same_site": true
+      },
+      "dns": {
+        "A": {
+          "status": "found",
+          "values": [
+            "192.0.2.2"
+          ]
+        },
+        "AAAA": {
+          "status": "no_record",
+          "values": []
+        },
+        "MX": {
+          "status": "found",
+          "values": [
+            "0 ."
+          ]
+        },
+        "NS": {
+          "status": "no_record",
+          "values": []
+        },
+        "TXT": {
+          "status": "no_record",
+          "values": []
+        },
+        "CNAME": {
+          "status": "no_record",
+          "values": []
+        }
+      },
+      "registration": {
+        "status": "found",
+        "source": "PhishTrace synthetic RDAP fixture",
+        "registered": "2018-01-01T00:00:00+00:00",
+        "expires": null,
+        "changed": null,
+        "registrar": "Example Fixture Registrar",
+        "domain_status": [
+          "active"
+        ]
+      },
+      "registration_age_days": 2727,
+      "risk": {
+        "score": 0,
+        "level": "low",
+        "signals": [
+          {
+            "code": "same_site",
+            "points": 0,
+            "detail": "Shares the supplied legitimate site boundary."
+          }
+        ]
+      },
+      "certificates": {
+        "source": "Synthetic CT fixture",
+        "query": "example.test",
+        "status": "found",
+        "certificates": [
+          {
+            "record_id": 101,
+            "names": [
+              "*.example.test",
+              "example.test",
+              "portal.example.test"
+            ],
+            "issuer": "Example Fixture CA",
+            "logged_at": "2025-06-05T14:00:00",
+            "valid_from": "2025-06-05T00:00:00",
+            "valid_until": "2025-09-05T00:00:00"
+          }
+        ],
+        "discovered": []
+      },
+      "threat_feeds": [
+        {
+          "source": "URLhaus",
+          "endpoint": "Synthetic URLhaus fixture",
+          "target": "example.test",
+          "status": "no_match",
+          "matches": []
+        },
+        {
+          "source": "ThreatFox",
+          "endpoint": "Synthetic ThreatFox fixture",
+          "target": "example.test",
+          "status": "no_match",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "domain": {
+        "hostname": "example-verify.test",
+        "site_domain": "example-verify.test",
+        "registration_domain": "example-verify.test",
+        "label": "example-verify"
+      },
+      "similarity": {
+        "distance": 7,
+        "similarity": 0.5,
+        "typo": null,
+        "is_idn": false,
+        "lookalike": null,
+        "brand_in_label": true,
+        "keywords": [
+          "verify"
+        ],
+        "same_site": false
+      },
+      "dns": {
+        "A": {
+          "status": "found",
+          "values": [
+            "192.0.2.10"
+          ]
+        },
+        "AAAA": {
+          "status": "found",
+          "values": [
+            "2001:db8::10"
+          ]
+        },
+        "MX": {
+          "status": "found",
+          "values": [
+            "10 mail.example-verify.test."
+          ]
+        },
+        "NS": {
+          "status": "found",
+          "values": [
+            "ns1.edge.test."
+          ]
+        },
+        "TXT": {
+          "status": "found",
+          "values": [
+            "\"v=spf1 -all\""
+          ]
+        },
+        "CNAME": {
+          "status": "no_record",
+          "values": []
+        }
+      },
+      "registration": {
+        "status": "found",
+        "source": "PhishTrace synthetic RDAP fixture",
+        "registered": "2025-06-16T18:00:00+00:00",
+        "expires": null,
+        "changed": null,
+        "registrar": "Example Fixture Registrar",
+        "domain_status": [
+          "active"
+        ]
+      },
+      "registration_age_days": 3,
+      "risk": {
+        "score": 89,
+        "level": "high",
+        "signals": [
+          {
+            "code": "brand_match",
+            "points": 30,
+            "detail": "Brand appears in the site label."
+          },
+          {
+            "code": "keywords",
+            "points": 12,
+            "detail": "Brand-like label with verify."
+          },
+          {
+            "code": "mail",
+            "points": 8,
+            "detail": "Brand-like host publishes mail exchangers."
+          },
+          {
+            "code": "recent_registration",
+            "points": 14,
+            "detail": "Registry creation date was 3 days before observation."
+          },
+          {
+            "code": "feed_historical_url",
+            "points": 25,
+            "detail": "A feed lists a URL on this host as offline or of unknown activity."
+          }
+        ]
+      },
+      "certificates": {
+        "source": "Synthetic CT fixture",
+        "query": "example-verify.test",
+        "status": "found",
+        "certificates": [
+          {
+            "record_id": 102,
+            "names": [
+              "examp1e.test",
+              "example-verify.test"
+            ],
+            "issuer": "Example Fixture CA",
+            "logged_at": "2025-06-17T17:00:00",
+            "valid_from": null,
+            "valid_until": null
+          }
+        ],
+        "discovered": []
+      },
+      "threat_feeds": [
+        {
+          "source": "URLhaus",
+          "endpoint": "Synthetic URLhaus fixture",
+          "target": "example-verify.test",
+          "status": "matched",
+          "matches": [
+            {
+              "kind": "url",
+              "value": "https://example-verify.test/fixture",
+              "scope": "host",
+              "classification": "malware_download",
+              "first_seen": "2025-06-17 14:00:00 UTC",
+              "confidence": null,
+              "record_id": "101",
+              "activity": "offline"
+            }
+          ]
+        },
+        {
+          "source": "ThreatFox",
+          "endpoint": "Synthetic ThreatFox fixture",
+          "target": "example-verify.test",
+          "status": "no_match",
+          "matches": []
+        },
+        {
+          "source": "ThreatFox",
+          "endpoint": "Synthetic ThreatFox fixture",
+          "target": "192.0.2.10",
+          "status": "matched",
+          "matches": [
+            {
+              "kind": "ip:port",
+              "value": "192.0.2.10:443",
+              "scope": "address",
+              "classification": "botnet_cc",
+              "first_seen": "2025-06-17 14:05:00 UTC",
+              "confidence": 75,
+              "record_id": "102",
+              "activity": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "domain": {
+        "hostname": "examp1e.test",
+        "site_domain": "examp1e.test",
+        "registration_domain": "examp1e.test",
+        "label": "examp1e"
+      },
+      "similarity": {
+        "distance": 1,
+        "similarity": 0.8571,
+        "typo": "substitution",
+        "is_idn": false,
+        "lookalike": "ascii",
+        "brand_in_label": false,
+        "keywords": [],
+        "same_site": false
+      },
+      "dns": {
+        "A": {
+          "status": "found",
+          "values": [
+            "192.0.2.10"
+          ]
+        },
+        "AAAA": {
+          "status": "no_record",
+          "values": []
+        },
+        "MX": {
+          "status": "no_record",
+          "values": []
+        },
+        "NS": {
+          "status": "found",
+          "values": [
+            "ns1.edge.test."
+          ]
+        },
+        "TXT": {
+          "status": "no_record",
+          "values": []
+        },
+        "CNAME": {
+          "status": "found",
+          "values": [
+            "edge.test."
+          ]
+        }
+      },
+      "registration": {
+        "status": "timeout",
+        "source": "PhishTrace synthetic RDAP fixture",
+        "registered": null,
+        "expires": null,
+        "changed": null,
+        "registrar": null,
+        "domain_status": []
+      },
+      "registration_age_days": null,
+      "risk": {
+        "score": 75,
+        "level": "high",
+        "signals": [
+          {
+            "code": "lookalike",
+            "points": 35,
+            "detail": "Brand label matches after ascii substitutions."
+          },
+          {
+            "code": "corroborated_advisory",
+            "points": 40,
+            "detail": "Two publishers document the exact hostname as an IOC."
+          }
+        ]
+      },
+      "certificates": {
+        "source": "Synthetic CT fixture",
+        "query": "examp1e.test",
+        "status": "found",
+        "certificates": [
+          {
+            "record_id": 102,
+            "names": [
+              "examp1e.test",
+              "example-verify.test"
+            ],
+            "issuer": "Example Fixture CA",
+            "logged_at": "2025-06-17T17:00:00",
+            "valid_from": null,
+            "valid_until": null
+          }
+        ],
+        "discovered": []
+      },
+      "threat_feeds": [
+        {
+          "source": "URLhaus",
+          "endpoint": "Synthetic URLhaus fixture",
+          "target": "examp1e.test",
+          "status": "no_match",
+          "matches": []
+        },
+        {
+          "source": "ThreatFox",
+          "endpoint": "Synthetic ThreatFox fixture",
+          "target": "examp1e.test",
+          "status": "no_match",
+          "matches": []
+        },
+        {
+          "source": "ThreatFox",
+          "endpoint": "Synthetic ThreatFox fixture",
+          "target": "192.0.2.10",
+          "status": "matched",
+          "matches": [
+            {
+              "kind": "ip:port",
+              "value": "192.0.2.10:443",
+              "scope": "address",
+              "classification": "botnet_cc",
+              "first_seen": "2025-06-17 14:05:00 UTC",
+              "confidence": 75,
+              "record_id": "102",
+              "activity": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "domain": {
+        "hostname": "unrelated.test",
+        "site_domain": "unrelated.test",
+        "registration_domain": "unrelated.test",
+        "label": "unrelated"
+      },
+      "similarity": {
+        "distance": 8,
+        "similarity": 0.1111,
+        "typo": null,
+        "is_idn": false,
+        "lookalike": null,
+        "brand_in_label": false,
+        "keywords": [],
+        "same_site": false
+      },
+      "dns": {
+        "A": {
+          "status": "nxdomain",
+          "values": []
+        },
+        "AAAA": {
+          "status": "nxdomain",
+          "values": []
+        },
+        "MX": {
+          "status": "nxdomain",
+          "values": []
+        },
+        "NS": {
+          "status": "nxdomain",
+          "values": []
+        },
+        "TXT": {
+          "status": "nxdomain",
+          "values": []
+        },
+        "CNAME": {
+          "status": "nxdomain",
+          "values": []
+        }
+      },
+      "registration": {
+        "status": "not_found",
+        "source": "PhishTrace synthetic RDAP fixture",
+        "registered": null,
+        "expires": null,
+        "changed": null,
+        "registrar": null,
+        "domain_status": []
+      },
+      "registration_age_days": null,
+      "risk": {
+        "score": 0,
+        "level": "low",
+        "signals": []
+      },
+      "certificates": {
+        "source": "Synthetic CT fixture",
+        "query": "unrelated.test",
+        "status": "no_match",
+        "certificates": [],
+        "discovered": []
+      },
+      "threat_feeds": [
+        {
+          "source": "URLhaus",
+          "endpoint": "Synthetic URLhaus fixture",
+          "target": "unrelated.test",
+          "status": "no_match",
+          "matches": []
+        },
+        {
+          "source": "ThreatFox",
+          "endpoint": "Synthetic ThreatFox fixture",
+          "target": "unrelated.test",
+          "status": "no_match",
+          "matches": []
+        }
+      ]
+    }
+  ],
+  "certificate_discovery": {
+    "source": "Synthetic CT fixture",
+    "query": "%.example.test",
+    "status": "found",
+    "certificates": [
+      {
+        "record_id": 101,
+        "names": [
+          "*.example.test",
+          "example.test",
+          "portal.example.test"
+        ],
+        "issuer": "Example Fixture CA",
+        "logged_at": "2025-06-05T14:00:00",
+        "valid_from": "2025-06-05T00:00:00",
+        "valid_until": "2025-09-05T00:00:00"
+      }
+    ],
+    "discovered": [
+      "portal.example.test"
+    ]
+  },
+  "advisory_matches": [
+    {
+      "topic": "Fictional leak-site reporting",
+      "match_type": "organization",
+      "value": "example",
+      "role": "mention",
+      "status": "reported",
+      "sources": [
+        {
+          "publisher": "Synthetic Research Group",
+          "source_url": "https://research.example/advisory-1",
+          "published": "2025-06-18",
+          "summary": "A synthetic advisory mentions the example brand in discussion of a fictional leak site.",
+          "topic": "Fictional leak-site reporting",
+          "match_type": "organization",
+          "value": "Example",
+          "role": "mention"
+        }
+      ],
+      "related_onion_references": []
+    },
+    {
+      "topic": "Fictional leak-site reporting",
+      "match_type": "domain",
+      "value": "examp1e.test",
+      "role": "documented_ioc",
+      "status": "corroborated_ioc",
+      "sources": [
+        {
+          "publisher": "Synthetic Research Group",
+          "source_url": "https://research.example/advisory-2",
+          "published": "2025-06-18",
+          "summary": "A synthetic advisory lists this hostname as an indicator.",
+          "topic": "Fictional leak-site reporting",
+          "match_type": "domain",
+          "value": "examp1e.test",
+          "role": "documented_ioc"
+        },
+        {
+          "publisher": "Synthetic Response Team",
+          "source_url": "https://response.example/advisory-2",
+          "published": "2025-06-19",
+          "summary": "A second synthetic publisher documents the same hostname.",
+          "topic": "Fictional leak-site reporting",
+          "match_type": "domain",
+          "value": "examp1e.test",
+          "role": "documented_ioc"
+        }
+      ],
+      "related_onion_references": []
+    }
+  ],
+  "relationships": [
+    {
+      "kind": "certificate",
+      "value": "102",
+      "hosts": [
+        "examp1e.test",
+        "example-verify.test"
+      ]
+    },
+    {
+      "kind": "indicator:ip:port",
+      "value": "192.0.2.10:443",
+      "hosts": [
+        "examp1e.test",
+        "example-verify.test"
+      ]
+    },
+    {
+      "kind": "ip",
+      "value": "192.0.2.10",
+      "hosts": [
+        "examp1e.test",
+        "example-verify.test"
+      ]
+    },
+    {
+      "kind": "nameserver",
+      "value": "ns1.edge.test",
+      "hosts": [
+        "examp1e.test",
+        "example-verify.test"
+      ]
+    }
+  ],
+  "limitations": [
+    "Risk scores are heuristic triage ratings. A low score does not establish safety.",
+    "DNS is scoped to the supplied hostname. RDAP is scoped to the registry-level domain.",
+    "Unavailable evidence adds zero points. IDN indicator coverage is limited to selected lookalikes.",
+    "Feed absence reflects source coverage and query scope. Shared infrastructure can be incidental.",
+    "Certificate names reflect logged certificates. Discovery does not verify ownership or current DNS.",
+    "Dark web evidence comes from public secondary sources. A mention is context only."
+  ]
+}

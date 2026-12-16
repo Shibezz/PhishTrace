@@ -1,0 +1,12 @@
+[
+  {
+    "publisher": "U.S. Department of Justice",
+    "source_url": "https://www.justice.gov/archives/opa/pr/justice-department-disrupts-prolific-alphvblackcat-ransomware-variant",
+    "published": "2023-12-19",
+    "summary": "The department reported that the group publicized its attacks on a dark web leak site.",
+    "topic": "Historical ALPHV/Blackcat leak-site reporting",
+    "match_type": "organization",
+    "value": "ALPHV",
+    "role": "mention"
+  }
+]

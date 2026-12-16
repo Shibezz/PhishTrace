@@ -1,0 +1,5 @@
+brand,candidate,label,label_group,source_url,published_on,reviewed_on
+example.test,example.test,0,Manually specified legitimate site scenario,,,2026-12-15
+example.test,example-verify.test,1,Manually specified keyword impersonation scenario,,,2026-12-15
+example.test,examp1e.test,1,Manually specified character-lookalike impersonation scenario,,,2026-12-15
+example.test,unrelated.test,0,Manually specified unrelated hostname scenario,,,2026-12-15
