@@ -12,7 +12,7 @@ flowchart TD
     E --> F[JSON and Markdown]
 ```
 
-See [offline-investigation.md](examples/offline-investigation.md) for a sample report and [WALKTHROUGH.md](WALKTHROUGH.md) for implementation and interview notes.
+See [offline-investigation.md](examples/offline-investigation.md) for a sample report and [WALKTHROUGH.md](WALKTHROUGH.md) for technical implementation details and design decisions.
 
 ## Run the demo
 
